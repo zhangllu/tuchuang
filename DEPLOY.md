@@ -1,8 +1,25 @@
 # 🚀 部署指南
 
+## 📦 已部署到 GitHub
+
+✅ **GitHub 部署状态**: 已成功部署
+- **仓库地址**: https://github.com/zhangllu/tuchuang
+- **分支**: main
+- **部署时间**: 2025-11-30 20:02:35
+- **标签**: v0.0.1
+
+### 推送命令：
+```bash
+git remote add github https://github.com/zhangllu/tuchuang.git
+git push -u github main
+git push github --tags
+```
+
+---
+
 ## 📦 已部署到 cnb.cool
 
-✅ **部署状态**: 已成功部署
+✅ **cnb.cool 部署状态**: 已成功部署
 - **仓库地址**: https://cnb.cool/luyu1008/tuchuang001
 - **分支**: main
 - **部署时间**: 2025-11-30 19:41:06
