@@ -1,5 +1,20 @@
 # 🚀 部署指南
 
+## 📦 已部署到 cnb.cool
+
+✅ **部署状态**: 已成功部署
+- **仓库地址**: https://cnb.cool/luyu1008/tuchuang001
+- **分支**: main
+- **部署时间**: 2025-11-30 19:41:06
+
+### 推送命令：
+```bash
+git remote add origin https://cnb:b2KN6b2nDSzT15fehdeQEPDO6FE@cnb.cool/luyu1008/tuchuang001.git
+git push -u origin main
+```
+
+---
+
 ## 方案一：Railway.app 部署（推荐⭐⭐⭐⭐⭐）
 
 ### 优点：
